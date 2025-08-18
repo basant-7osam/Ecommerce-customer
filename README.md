@@ -1,4 +1,4 @@
-# Ecommerce Customers Project: 
+# Ecommerce Customers Project 
 A machine learning project that predicts yearly customer spending based on demographics and usage data.
 # Features
 - Exploratory Data Analysis (EDA) with Pandas & Seaborn  
